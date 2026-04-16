@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CPU Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>CPU Scheduling Simulator</h1>
+
+<div class="container">
+    <input id="pid" placeholder="P1">
+    <input id="at" type="number" placeholder="Arrival Time">
+    <input id="bt" type="number" placeholder="Burst Time">
+    <input id="priority" type="number" placeholder="Priority">
+
+    <button onclick="addProcess()">Add</button>
+    <button onclick="reset()">Reset</button>
+
+    <table id="ptable">
+        <tr>
+            <th>PID</th><th>AT</th><th>BT</th><th>Priority</th>
+        </tr>
+    </table>
+
+    <br>
+
+    <button onclick="run('fcfs')">FCFS</button>
+    <button onclick="run('sjf')">SJF</button>
+    <button onclick="run('srtf')">SRTF</button>
+
+    <input id="quantum" type="number" placeholder="Quantum">
+    <button onclick="run('rr')">Round Robin</button>
+
+    <button onclick="run('priority')">Priority</button>
+
+    <div id="gantt"></div>
+    <div id="result"></div>
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
